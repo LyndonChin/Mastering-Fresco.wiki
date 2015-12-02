@@ -1,5 +1,6 @@
+DraweeEventTracker
+---
 通过一个 `ArrayBlockingQueue` 记录操作顺序，方便调试。
-
 ```java
   public static enum Event {
     ON_SET_HIERARCHY,
@@ -24,3 +25,7 @@
     ON_ACTIVITY_STOP
   }
 ```
+
+RetryManager
+---
+> Manages retries for an image
